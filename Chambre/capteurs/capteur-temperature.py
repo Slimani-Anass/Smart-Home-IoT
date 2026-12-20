@@ -16,11 +16,11 @@ def on_connect(client, userdata, flags, reason_code, properties):
     if reason_code == 0:
         client.publish(TOPIC_STATUT, "online", qos=1, retain=True)
 
-
+#Create an MQTT client
 client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.on_connect = on_connect
 
-# En cas de coupure, le broker publie le statut offline.
+#Last Will En cas de coupure, le broker publie le statut offline.
 client.will_set(TOPIC_STATUT, "offline", qos=1, retain=True)
 
 # Connexion au broker avec les identifiants du projet et le certificat TLS.
