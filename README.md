@@ -67,8 +67,8 @@ Les valeurs proposées pour la démonstration locale sont les suivantes.
 
 ```dotenv
 MQTT_USERNAME=iot_mqtt
-MQTT_PASSWORD='mqtt_demo_2026'
-POSTGRES_PASSWORD='postgres_demo_2026'
+MQTT_PASSWORD=mqtt_demo_2026
+POSTGRES_PASSWORD=postgres_demo_2026
 NODE_RED_USERNAME=admin
 NODE_RED_PASSWORD=admin
 ```
